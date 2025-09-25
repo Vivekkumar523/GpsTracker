@@ -1,0 +1,39 @@
+name: trackerapp
+description: A Flutter location tracking app with timer-based notifications
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Location & Timer Services
+  geolocator: ^10.1.0
+  geocoding: ^4.0.0
+  permission_handler: ^11.0.2
+  
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  
+  # State Management
+  get: ^4.6.6
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # HTTP Requests
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
