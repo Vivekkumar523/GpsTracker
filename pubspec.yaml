@@ -26,6 +26,9 @@ dependencies:
   
   # Storage
   shared_preferences: ^2.2.2
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  # pdf_render: ^1.4.12
   
   # HTTP Requests
   http: ^1.1.0

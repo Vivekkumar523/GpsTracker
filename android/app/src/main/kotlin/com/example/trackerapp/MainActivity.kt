@@ -1,4 +1,4 @@
-package com.example.trackerapp
+package com.tracker.trackerapp
 
 import io.flutter.embedding.android.FlutterActivity
 

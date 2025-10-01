@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:trackerapp/permission.dart';
+import 'package:trackerapp/pdfviewr/user_info.dart';
+import 'package:trackerapp/user_login.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -17,7 +18,9 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.blue,
         useMaterial3: true,
       ),
-      home: PermissionScreen(),
+      home: UserLogin(),
+
+      // PermissionScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
